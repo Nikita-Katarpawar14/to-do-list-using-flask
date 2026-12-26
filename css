@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 50px;
+    background-color: rgb(172, 172, 248);
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+    background-color: rgb(204, 167, 238);
+}
+
+button {
+    padding: 10px;
+    color: rgb(245, 245, 6);
+    background-color: rgb(9, 96, 96);
+}
+
+li {
+    margin: 10px;
+}
